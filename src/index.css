@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@layer base {
+  body {
+    background-color: #FDFBF9;
+    color: #333333;
+  }
+}
+
+@theme {
+  --color-nav-bg: #E8DFD3;
+  --color-body-bg: #FDFBF9;
+  --color-text-main: #333333;
+  --color-text-light: #FDFBF9;
+  --color-taupe-accent: #74605A;
+  --color-soft-beige: #E5DFD3;
+  --color-linen-white: #F9F7F2;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Lato", sans-serif;
+  --font-script: "Great Vibes", cursive;
+
+  --letter-spacing-widest: .25em;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lato:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@300;400&display=swap');
